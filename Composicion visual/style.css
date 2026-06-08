@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fffafc;
+  color: #5d4037;
+  min-height: 2000px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.navbar-sakura {
+  position: sticky;
+  top: 0;
+  background-color: rgba(255, 250, 252, 0.95);
+  backdrop-filter: blur(5px);
+  padding: 0.8rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffdae9;
+  z-index: 1000;
+}
+
+.navbar-sakura .logo {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-wing {
+  color: #fbb6d3;
+}
+
+.navbar-sakura .nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.magic-container {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  background-image: url(tomoeda.png);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid #ffdae9;
+}
+
+.magic-circle-bg {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border: 2px dashed rgba(255, 218, 233, 0.4);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.magic-slogan {
+  position: relative;
+  top: -150px;
+  font-weight: 300;
+  font-size: 1.8rem;
+  font-style: italic;
+  text-align: center;
+  max-width: 500px;
+  z-index: 10;
+}
+
+.element-star-staff {
+  position: absolute;
+  bottom: 150px;
+  right: 15%;
+  font-size: 4rem;
+  opacity: 0.4;
+  z-index: 5;
+}
+
+.character-kero {
+  position: absolute;
+  bottom: 180px;
+  left: 20%;
+  width: 200px;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+  animation: floatKero 5s ease-in-out infinite;
+  z-index: 20;
+}
+
+.character-sakura {
+  position: absolute;
+  bottom: 20px;
+  left: 16%;
+  width: 200px;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+
+  z-index: 50;
+}
+
+.petal {
+  position: absolute;
+  font-size: 1.2rem;
+  opacity: 0.6;
+  z-index: 2;
+}
+.p1 {
+  top: 10%;
+  left: 10%;
+  animation: drift 8s infinite linear;
+}
+.p2 {
+  top: 30%;
+  right: 15%;
+  animation: drift 10s infinite linear reverse;
+}
+
+.footer-fixed-sakura {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #5d4037;
+  color: #fffafc;
+  text-align: center;
+  padding: 0.6rem;
+  font-size: 0.75rem;
+  z-index: 1000;
+}
+
+.staff-icon {
+  color: #ffdae9;
+  margin-right: 5px;
+}
+
+.scroll-explanation {
+  padding: 5rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.scroll-explanation h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.debug-guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.guide-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #ffdae9;
+}
+
+.guide-item .type {
+  background: #ffdae9;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/*animacionessss*/
+@keyframes floatKero {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+@keyframes drift {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(100px, 100px) rotate(360deg);
+    opacity: 0;
+  }
+}
